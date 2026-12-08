@@ -1,0 +1,21 @@
+{
+  "name": "windupmagic-plugins",
+  "owner": {
+    "name": "WindUpMagic"
+  },
+  "plugins": [
+    {
+      "name": "ole-attachment-extract",
+      "source": "./ole-attachment-extract",
+      "version": "1.20261208.1",
+      "description": "Extract OLE/Package attachments embedded in Office files (pptx/docx/xlsx) and restore their real original filenames, with Chinese/GBK support.",
+      "displayName": "OLE Attachment Extract",
+      "displayName_i18n": {
+        "zh-CN": "OLE内嵌附件提取"
+      },
+      "description_i18n": {
+        "zh-CN": "从 Office 文件(pptx/docx/xlsx)中提取内嵌的 OLE/Package 附件，并自动还原附件的真实原始文件名，支持中文(GBK)环境"
+      }
+    }
+  ]
+}
