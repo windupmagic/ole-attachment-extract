@@ -1,0 +1,7 @@
+{
+  "name": "ole-attachment-extract",
+  "version": "1.20261208.1",
+  "description": "Extract OLE/Package attachments embedded in Office files (pptx/docx/xlsx) and restore their real original filenames, with Chinese/GBK support.",
+  "author": { "name": "WindUpMagic" },
+  "skills": "./skills"
+}
